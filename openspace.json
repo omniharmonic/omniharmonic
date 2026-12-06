@@ -10,7 +10,7 @@
   "deploy": {
     "target": "github-pages",
     "url": "https://omniharmonic.github.io/omniharmonic/",
-    "customDomain": null
+    "customDomain": "omniharmonic.com"
   },
   "features": {
     "forms": true,
