@@ -257,7 +257,7 @@
   "seo": {
     "titleTemplate": "%s — omniharmonic",
     "description": "Explore regenerative systems and participatory design with Benjamin Life, focusing on civic innovation and transformative collaboration.",
-    "image": "media/2026/10/the-arc-3-copy-zc55.webp"
+    "image": "media/2026/10/the-arc-3-white-j0ww.webp"
   },
   "locale": "en-US",
   "integrations": {
@@ -271,5 +271,12 @@
       "to": "/",
       "status": 301
     }
-  ]
+  ],
+  "logo": {
+    "src": "media/2026/10/the-arc-3-white-j0ww.webp",
+    "alt": "omniharmonic",
+    "width": 2400,
+    "height": 2400
+  },
+  "favicon": "media/2026/10/the-arc-3-white-j0ww.webp"
 }
